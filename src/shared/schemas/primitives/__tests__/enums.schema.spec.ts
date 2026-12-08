@@ -115,7 +115,7 @@ describe('WasteSubtypeSchema', () => {
     'Industrial Sludge',
     'Others (if organic)',
     'Pulp, Paper and Cardboard',
-    'Textile',
+    'Textiles',
     'Tobacco',
     'Wood and Wood Products',
   ])('accepts the canonical waste subtype "%s"', (value) => {
@@ -131,7 +131,7 @@ describe('WasteSubtypeSchema', () => {
     expect(result.success).toBe(false);
   });
 
-  it.each(['Paper', 'Pulp, Paper and Cardboard ', 'textile', 'Textiles'])(
+  it.each(['Paper', 'Pulp, Paper and Cardboard ', 'textile', 'Textile'])(
     'rejects the near-miss waste subtype "%s"',
     (value) => {
       expect(WasteSubtypeSchema.safeParse(value).success).toBe(false);
@@ -147,7 +147,7 @@ describe('WasteTypeSchema', () => {
     });
   });
 
-  it.each(['Textile', 'Pulp, Paper and Cardboard'])(
+  it.each(['Textiles', 'Pulp, Paper and Cardboard'])(
     'keeps rejecting "%s" as a waste type even though it is a waste subtype',
     (value) => {
       expect(WasteTypeSchema.safeParse(value).success).toBe(false);

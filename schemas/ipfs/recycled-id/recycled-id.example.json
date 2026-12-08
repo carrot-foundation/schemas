@@ -1,7 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/carrot-foundation/schemas/refs/tags/v6.2.0/schemas/ipfs/recycled-id/recycled-id.schema.json",
   "schema": {
-    "hash": "11ca271c37b7d583effa35a4f8cd6e5b3c64fb8e5e1cd0be59e9b57dd97f1a90",
+    "hash": "e87e56ae45281defabf281c328a4a1d9ba42c5d77b8838b710a3c1b183870f86",
     "type": "RecycledID",
     "version": "6.2.0",
     "ipfs_uri": "ipfs://bafybeihozcjncfp7fifukcummybyc2je3sft7h7rosrjfn46tfpf4l73z4"
