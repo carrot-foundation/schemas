@@ -10,14 +10,14 @@ type SourceWasteSubtypeRecord = {
 
 /**
  * Registers the tests proving that a certificate schema accepts and preserves the
- * `Pulp, Paper and Cardboard` and `Textile` subtypes in the waste properties it
+ * `Pulp, Paper and Cardboard` and `Textiles` subtypes in the waste properties it
  * inherits from its source MassID, and rejects a subtype outside the canonical list.
  */
 export function runSourceWasteSubtypeCases<T extends SourceWasteSubtypeRecord>(
   schema: z.ZodType<T>,
   base: T,
 ) {
-  it.each(['Pulp, Paper and Cardboard', 'Textile'] as const)(
+  it.each(['Pulp, Paper and Cardboard', 'Textiles'] as const)(
     'accepts and preserves the "%s" source waste subtype',
     (subtype) => {
       const input: SourceWasteSubtypeRecord = structuredClone(base);
@@ -31,7 +31,7 @@ export function runSourceWasteSubtypeCases<T extends SourceWasteSubtypeRecord>(
     expectSchemaInvalid(schema, base, (invalid) => {
       const draft: SourceWasteSubtypeRecord = invalid;
       draft.data.waste_properties.subtype =
-        'Textiles' as unknown as WasteSubtype;
+        'Textile' as unknown as WasteSubtype;
     });
   });
 }

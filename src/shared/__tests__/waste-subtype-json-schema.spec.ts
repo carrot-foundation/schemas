@@ -69,7 +69,7 @@ describe.each(families)('generated $name JSON Schema', (family) => {
     expect(family.validate(family.example)).toBe(true);
   });
 
-  it.each(['Pulp, Paper and Cardboard', 'Textile'])(
+  it.each(['Pulp, Paper and Cardboard', 'Textiles'])(
     'accepts the "%s" waste subtype',
     (subtype) => {
       expect(family.validate(withWasteProperties(family, { subtype }))).toBe(
@@ -80,14 +80,14 @@ describe.each(families)('generated $name JSON Schema', (family) => {
 
   it('rejects a waste subtype outside the canonical list', () => {
     expect(
-      family.validate(withWasteProperties(family, { subtype: 'Textiles' })),
+      family.validate(withWasteProperties(family, { subtype: 'Textile' })),
     ).toBe(false);
   });
 
-  it('keeps rejecting Textile as the waste type', () => {
+  it('keeps rejecting Textiles as the waste type', () => {
     expect(
       family.validate(
-        withWasteProperties(family, { type: 'Textile', subtype: 'Textile' }),
+        withWasteProperties(family, { type: 'Textiles', subtype: 'Textiles' }),
       ),
     ).toBe(false);
   });

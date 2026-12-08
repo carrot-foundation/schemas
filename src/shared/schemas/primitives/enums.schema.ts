@@ -182,7 +182,7 @@ export const WasteSubtypeSchema = z
     'Industrial Sludge',
     'Others (if organic)',
     'Pulp, Paper and Cardboard',
-    'Textile',
+    'Textiles',
     'Tobacco',
     'Wood and Wood Products',
   ])

@@ -24,7 +24,7 @@ describe('WastePropertiesSchema', () => {
     expectSchemaInvalidWithout(schema, base, 'subtype');
   });
 
-  it.each(['Pulp, Paper and Cardboard', 'Textile'] as const)(
+  it.each(['Pulp, Paper and Cardboard', 'Textiles'] as const)(
     'accepts and preserves the "%s" subtype',
     (subtype) => {
       const input = { ...base, subtype };
@@ -35,14 +35,14 @@ describe('WastePropertiesSchema', () => {
 
   it('rejects a subtype outside the canonical list', () => {
     expectSchemaInvalid(schema, base, (invalid) => {
-      invalid.subtype = 'Textiles' as unknown as (typeof invalid)['subtype'];
+      invalid.subtype = 'Textile' as unknown as (typeof invalid)['subtype'];
     });
   });
 
-  it('rejects Textile as the waste type', () => {
+  it('rejects Textiles as the waste type', () => {
     expectSchemaInvalid(schema, base, (invalid) => {
-      invalid.type = 'Textile' as unknown as (typeof invalid)['type'];
-      invalid.subtype = 'Textile';
+      invalid.type = 'Textiles' as unknown as (typeof invalid)['type'];
+      invalid.subtype = 'Textiles';
     });
   });
 

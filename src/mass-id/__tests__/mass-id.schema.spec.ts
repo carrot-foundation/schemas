@@ -81,7 +81,7 @@ describe('MassIDIpfsSchema', () => {
     }, ['Waste Subtype attribute must equal waste_properties.subtype']);
   });
 
-  describe.each(['Pulp, Paper and Cardboard', 'Textile'] as const)(
+  describe.each(['Pulp, Paper and Cardboard', 'Textiles'] as const)(
     'with the "%s" waste subtype',
     (subtype) => {
       const withSubtype = (attributeSubtype: string = subtype) => {
@@ -111,22 +111,22 @@ describe('MassIDIpfsSchema', () => {
 
       it('rejects a Waste Subtype attribute that disagrees with the data', () => {
         const otherSubtype =
-          subtype === 'Textile' ? 'Pulp, Paper and Cardboard' : 'Textile';
+          subtype === 'Textiles' ? 'Pulp, Paper and Cardboard' : 'Textiles';
 
         expectIssuesContain(schema, () => withSubtype(otherSubtype), [
           'Waste Subtype attribute must equal waste_properties.subtype',
         ]);
       });
 
-      it('keeps rejecting Textile as the waste type', () => {
+      it('keeps rejecting Textiles as the waste type', () => {
         expectSchemaInvalid(schema, withSubtype(), (invalid) => {
           invalid.data.waste_properties.type =
-            'Textile' as unknown as typeof invalid.data.waste_properties.type;
+            'Textiles' as unknown as typeof invalid.data.waste_properties.type;
           const wasteTypeAttrIndex = invalid.attributes.findIndex(
             (attr) => attr.trait_type === 'Waste Type',
           );
           expect(wasteTypeAttrIndex).toBeGreaterThanOrEqual(0);
-          invalid.attributes[wasteTypeAttrIndex].value = 'Textile';
+          invalid.attributes[wasteTypeAttrIndex].value = 'Textiles';
         });
       });
     },

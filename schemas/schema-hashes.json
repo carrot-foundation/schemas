@@ -2,7 +2,7 @@
   "version": "6.2.0",
   "schemas": {
     "ipfs/recycled-id/recycled-id.schema.json": {
-      "hash": "11ca271c37b7d583effa35a4f8cd6e5b3c64fb8e5e1cd0be59e9b57dd97f1a90",
+      "hash": "e87e56ae45281defabf281c328a4a1d9ba42c5d77b8838b710a3c1b183870f86",
       "path": "ipfs/recycled-id/recycled-id.schema.json"
     },
     "ipfs/methodology/methodology.schema.json": {
@@ -14,11 +14,11 @@
       "path": "ipfs/mass-id-audit/mass-id-audit.schema.json"
     },
     "ipfs/mass-id/mass-id.schema.json": {
-      "hash": "ef12f52624afd2f7c5acf8960ade08a949358d188858b100932b4bf916836da1",
+      "hash": "cc281864141e3ae91ec8516092600403846a5e6011cbcaa1478acc7718c6a57d",
       "path": "ipfs/mass-id/mass-id.schema.json"
     },
     "ipfs/gas-id/gas-id.schema.json": {
-      "hash": "9aeb2d3f079c7212430ec010387526238052ba52db5e5c147be315210813236a",
+      "hash": "bc66a70d4b52d29be3d0587bc17988f53eb44e3308703772a9443f009484e982",
       "path": "ipfs/gas-id/gas-id.schema.json"
     },
     "ipfs/credit-retirement-receipt/credit-retirement-receipt.schema.json": {
