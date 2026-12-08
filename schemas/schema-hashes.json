@@ -1,40 +1,40 @@
 {
-  "version": "6.2.0",
+  "version": "7.0.0",
   "schemas": {
     "ipfs/recycled-id/recycled-id.schema.json": {
-      "hash": "e87e56ae45281defabf281c328a4a1d9ba42c5d77b8838b710a3c1b183870f86",
+      "hash": "90000655cb4551647448e343ea799630936808c219ec95dc4715469b74c9102b",
       "path": "ipfs/recycled-id/recycled-id.schema.json"
     },
     "ipfs/methodology/methodology.schema.json": {
-      "hash": "ee7d10472538f9e6671998d1a98323db6f07273d51195247913f24eec4cc5806",
+      "hash": "2a78eedf9674bdf1fd9f9140e143143f736550e0bc554bc883aa67a92e86a12b",
       "path": "ipfs/methodology/methodology.schema.json"
     },
     "ipfs/mass-id-audit/mass-id-audit.schema.json": {
-      "hash": "a110483614d4ff03e84ea04423f1eafe691f7aae29a60e8fedd626e381fdc1f0",
+      "hash": "405a6cc5f01e132687267fd5291b2f38e1c199441bf6c18c572aacaa0304913d",
       "path": "ipfs/mass-id-audit/mass-id-audit.schema.json"
     },
     "ipfs/mass-id/mass-id.schema.json": {
-      "hash": "cc281864141e3ae91ec8516092600403846a5e6011cbcaa1478acc7718c6a57d",
+      "hash": "8f3cfe9c8bb249eb93940320211df22f896eac173b86e0537398b09aca4183c8",
       "path": "ipfs/mass-id/mass-id.schema.json"
     },
     "ipfs/gas-id/gas-id.schema.json": {
-      "hash": "bc66a70d4b52d29be3d0587bc17988f53eb44e3308703772a9443f009484e982",
+      "hash": "197223d245e455af95cb22761cf18b24d9274730fad96cb95c58e0574a21c951",
       "path": "ipfs/gas-id/gas-id.schema.json"
     },
     "ipfs/credit-retirement-receipt/credit-retirement-receipt.schema.json": {
-      "hash": "780248f9220966180bf72aa74010e3aa5f3940caea9966a73535c83a8e733caa",
+      "hash": "665e7c9f06e21bac2495da62bb5eb31116d39a1d9a1bc6a533cfe816b7f5cecb",
       "path": "ipfs/credit-retirement-receipt/credit-retirement-receipt.schema.json"
     },
     "ipfs/credit-purchase-receipt/credit-purchase-receipt.schema.json": {
-      "hash": "84bea2e443dc44e7c61f4d536ad8709d1aeb1adc15e726c32b24f7f6c4ee0af0",
+      "hash": "b5243d0a85a7073aa988fb9c88aba9dae0478e284cf173be205d618d87898586",
       "path": "ipfs/credit-purchase-receipt/credit-purchase-receipt.schema.json"
     },
     "ipfs/credit/credit.schema.json": {
-      "hash": "68421000f1e74b6eec37e1ea8c70ec0ff829a5e53a133a04e31405efb1d2c67b",
+      "hash": "9852a4a562a4cc01d4baa3e62292f6ff1f0e0dd695dbb29e80df4f7300450188",
       "path": "ipfs/credit/credit.schema.json"
     },
     "ipfs/collection/collection.schema.json": {
-      "hash": "b9ce57cf8f3e0ec45dcc21ac9c0834b3cd37b341af3e4bc23ae52bb3c439d4b8",
+      "hash": "3dacd2b85b4aa9190fe9972f84642cabfe5a285b67fa7a9de8293c2c2747aa98",
       "path": "ipfs/collection/collection.schema.json"
     }
   }

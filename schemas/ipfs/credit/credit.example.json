@@ -1,9 +1,9 @@
 {
-  "$schema": "https://raw.githubusercontent.com/carrot-foundation/schemas/refs/tags/v6.2.0/schemas/ipfs/credit/credit.schema.json",
+  "$schema": "https://raw.githubusercontent.com/carrot-foundation/schemas/refs/tags/v7.0.0/schemas/ipfs/credit/credit.schema.json",
   "schema": {
-    "hash": "68421000f1e74b6eec37e1ea8c70ec0ff829a5e53a133a04e31405efb1d2c67b",
+    "hash": "9852a4a562a4cc01d4baa3e62292f6ff1f0e0dd695dbb29e80df4f7300450188",
     "type": "Credit",
-    "version": "6.2.0",
+    "version": "7.0.0",
     "ipfs_uri": "ipfs://bafybeifyqyznvcdgf36wbizwdnqbdaon4by3b44h3oyxnsjga6tns7zutm"
   },
   "environment": {

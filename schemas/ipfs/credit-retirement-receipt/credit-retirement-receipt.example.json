@@ -1,9 +1,9 @@
 {
-  "$schema": "https://raw.githubusercontent.com/carrot-foundation/schemas/refs/tags/v6.2.0/schemas/ipfs/credit-retirement-receipt/credit-retirement-receipt.schema.json",
+  "$schema": "https://raw.githubusercontent.com/carrot-foundation/schemas/refs/tags/v7.0.0/schemas/ipfs/credit-retirement-receipt/credit-retirement-receipt.schema.json",
   "schema": {
-    "hash": "780248f9220966180bf72aa74010e3aa5f3940caea9966a73535c83a8e733caa",
+    "hash": "665e7c9f06e21bac2495da62bb5eb31116d39a1d9a1bc6a533cfe816b7f5cecb",
     "type": "CreditRetirementReceipt",
-    "version": "6.2.0",
+    "version": "7.0.0",
     "ipfs_uri": "ipfs://bafybeibgxmejmgefhdzetidadejdwcu26ebj5hsfro7pex43ivuqyoxuxi"
   },
   "environment": {

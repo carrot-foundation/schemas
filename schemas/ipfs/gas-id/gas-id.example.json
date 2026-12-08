@@ -1,9 +1,9 @@
 {
-  "$schema": "https://raw.githubusercontent.com/carrot-foundation/schemas/refs/tags/v6.2.0/schemas/ipfs/gas-id/gas-id.schema.json",
+  "$schema": "https://raw.githubusercontent.com/carrot-foundation/schemas/refs/tags/v7.0.0/schemas/ipfs/gas-id/gas-id.schema.json",
   "schema": {
-    "hash": "bc66a70d4b52d29be3d0587bc17988f53eb44e3308703772a9443f009484e982",
+    "hash": "197223d245e455af95cb22761cf18b24d9274730fad96cb95c58e0574a21c951",
     "type": "GasID",
-    "version": "6.2.0",
+    "version": "7.0.0",
     "ipfs_uri": "ipfs://bafybeie5p6yw3ygxkw76jzoxzg5vkvc5efjmhr4uv6qtugtfwegwocwz4a"
   },
   "environment": {

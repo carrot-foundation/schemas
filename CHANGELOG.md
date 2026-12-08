@@ -2,6 +2,20 @@
 
 All notable changes to this project will be documented in this file. See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [7.0.0](https://github.com/carrot-foundation/schemas/compare/v6.2.0...v7.0.0) (2026-12-08)
+
+### ⚠ BREAKING CHANGES
+
+- **shared:** WasteSubtypeSchema no longer accepts `Textile`; use
+  `Textiles`. The WasteSubtype type drops the `Textile` member.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01RNyZfnBUpNV2JiqPz4cq1E
+
+### Features
+
+- **shared:** rename the Textile waste subtype to Textiles ([401b801](https://github.com/carrot-foundation/schemas/commit/401b801c7e39f4a4474960042a2d395144b74620))
+
 ## [6.2.0](https://github.com/carrot-foundation/schemas/compare/v6.1.1...v6.2.0) (2026-11-10)
 
 ### Features

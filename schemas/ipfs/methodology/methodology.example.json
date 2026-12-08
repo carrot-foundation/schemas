@@ -1,9 +1,9 @@
 {
-  "$schema": "https://raw.githubusercontent.com/carrot-foundation/schemas/refs/tags/v6.2.0/schemas/ipfs/methodology/methodology.schema.json",
+  "$schema": "https://raw.githubusercontent.com/carrot-foundation/schemas/refs/tags/v7.0.0/schemas/ipfs/methodology/methodology.schema.json",
   "schema": {
-    "hash": "ee7d10472538f9e6671998d1a98323db6f07273d51195247913f24eec4cc5806",
+    "hash": "2a78eedf9674bdf1fd9f9140e143143f736550e0bc554bc883aa67a92e86a12b",
     "type": "Methodology",
-    "version": "6.2.0",
+    "version": "7.0.0",
     "ipfs_uri": "ipfs://bafybeigwemoy4uj7mvnhicmxorjc6j3txdjvao6nhvji67icygdwvqjtlq"
   },
   "environment": {

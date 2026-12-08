@@ -1,9 +1,9 @@
 {
-  "$schema": "https://raw.githubusercontent.com/carrot-foundation/schemas/refs/tags/v6.2.0/schemas/ipfs/collection/collection.schema.json",
+  "$schema": "https://raw.githubusercontent.com/carrot-foundation/schemas/refs/tags/v7.0.0/schemas/ipfs/collection/collection.schema.json",
   "schema": {
-    "hash": "b9ce57cf8f3e0ec45dcc21ac9c0834b3cd37b341af3e4bc23ae52bb3c439d4b8",
+    "hash": "3dacd2b85b4aa9190fe9972f84642cabfe5a285b67fa7a9de8293c2c2747aa98",
     "type": "Collection",
-    "version": "6.2.0",
+    "version": "7.0.0",
     "ipfs_uri": "ipfs://bafybeidvue6dqd235dkpi73uxxxnerqcff6dqmqcn76nadjcmmkou27mjq"
   },
   "environment": {

@@ -1,9 +1,9 @@
 {
-  "$schema": "https://raw.githubusercontent.com/carrot-foundation/schemas/refs/tags/v6.2.0/schemas/ipfs/mass-id/mass-id.schema.json",
+  "$schema": "https://raw.githubusercontent.com/carrot-foundation/schemas/refs/tags/v7.0.0/schemas/ipfs/mass-id/mass-id.schema.json",
   "schema": {
-    "hash": "cc281864141e3ae91ec8516092600403846a5e6011cbcaa1478acc7718c6a57d",
+    "hash": "8f3cfe9c8bb249eb93940320211df22f896eac173b86e0537398b09aca4183c8",
     "type": "MassID",
-    "version": "6.2.0",
+    "version": "7.0.0",
     "ipfs_uri": "ipfs://bafybeigz7vfpvlvn7wcl43wrddh5i2asywmjgehi3fzgvgm6isimsmxpzq"
   },
   "environment": {
